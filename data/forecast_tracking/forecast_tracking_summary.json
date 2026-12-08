@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-08T00:44:55.205819+00:00",
+  "generated_at_utc": "2026-12-08T22:31:28.672578+00:00",
   "latest_price_date": "2026-12-08",
   "log_rows": 8540,
-  "rows_added": 140,
-  "rows_scored_this_run": 38,
+  "rows_added": 0,
+  "rows_scored_this_run": 0,
   "v4_7d": {
     "label": "Context only. The 7-day direction model passed one final holdout (60 forecasts, 50% right against a 37% baseline). That sample is small, the 30- and 365-day versions did not qualify, and no buy or sell rule has been shown to work with it.",
     "status": "CONTEXT_ONLY",
@@ -21,8 +21,8 @@
         "horizon_days": 7,
         "origin_date": "2026-12-08",
         "target_date": "2026-12-15",
-        "origin_price": 47151.0,
-        "probability_up": 0.4140611179894674,
+        "origin_price": 47389.0,
+        "probability_up": 0.407394272161179,
         "direction": "DOWN_OR_FLAT",
         "complete_training_rows": 2271,
         "complete_validation_rows": 120,
@@ -38,8 +38,8 @@
         "horizon_days": 7,
         "origin_date": "2026-12-08",
         "target_date": "2026-12-15",
-        "origin_price": 1438.3,
-        "probability_up": 0.386498297107045,
+        "origin_price": 1432.32,
+        "probability_up": 0.4018661475630363,
         "direction": "DOWN_OR_FLAT",
         "complete_training_rows": 2271,
         "complete_validation_rows": 120,
@@ -60,7 +60,7 @@
       "forecasts_scored": 55,
       "direction_hit_rate": 0.5272727272727272,
       "band_coverage": 0.9818181818181818,
-      "mean_realized_return_pct": -6.851619211514271,
+      "mean_realized_return_pct": -6.851619211501818,
       "brier_score": 0.23065809678342097,
       "first_origin_date": "2026-10-06",
       "next_target_date": "2026-12-09"
@@ -73,7 +73,7 @@
       "forecasts_scored": 33,
       "direction_hit_rate": 0.09090909090909091,
       "band_coverage": 0.9696969696969697,
-      "mean_realized_return_pct": -25.687094047446408,
+      "mean_realized_return_pct": -25.68709404757576,
       "brier_score": 0.2008558513901837,
       "first_origin_date": "2026-10-06",
       "next_target_date": "2026-12-09"
@@ -125,7 +125,7 @@
       "forecasts_scored": 55,
       "direction_hit_rate": 0.5454545454545454,
       "band_coverage": 0.7818181818181819,
-      "mean_realized_return_pct": -5.732468393332683,
+      "mean_realized_return_pct": -5.732468393257091,
       "brier_score": 0.24856053805053224,
       "first_origin_date": "2026-10-06",
       "next_target_date": "2026-12-09"
@@ -138,7 +138,7 @@
       "forecasts_scored": 33,
       "direction_hit_rate": 0.0,
       "band_coverage": 0.24242424242424243,
-      "mean_realized_return_pct": -23.335544642463883,
+      "mean_realized_return_pct": -23.33554464257576,
       "brier_score": 0.25820539204377047,
       "first_origin_date": "2026-10-06",
       "next_target_date": "2026-12-09"
@@ -190,7 +190,7 @@
       "forecasts_scored": 55,
       "direction_hit_rate": 0.6,
       "band_coverage": 0.9090909090909091,
-      "mean_realized_return_pct": -5.427593341191944,
+      "mean_realized_return_pct": -5.427593341221818,
       "brier_score": 0.21821531227279975,
       "first_origin_date": "2026-10-06",
       "next_target_date": "2026-12-09"
@@ -203,7 +203,7 @@
       "forecasts_scored": 33,
       "direction_hit_rate": 0.15151515151515152,
       "band_coverage": 0.36363636363636365,
-      "mean_realized_return_pct": -23.306332963848487,
+      "mean_realized_return_pct": -23.306332963939393,
       "brier_score": 0.14285800486642874,
       "first_origin_date": "2026-10-06",
       "next_target_date": "2026-12-09"
@@ -255,7 +255,7 @@
       "forecasts_scored": 55,
       "direction_hit_rate": 0.7090909090909091,
       "band_coverage": 0.8727272727272727,
-      "mean_realized_return_pct": -6.00985944905524,
+      "mean_realized_return_pct": -6.009859449118182,
       "brier_score": 0.19066826515444918,
       "first_origin_date": "2026-10-06",
       "next_target_date": "2026-12-09"
@@ -268,7 +268,7 @@
       "forecasts_scored": 33,
       "direction_hit_rate": 0.06060606060606061,
       "band_coverage": 0.15151515151515152,
-      "mean_realized_return_pct": -26.008380472837214,
+      "mean_realized_return_pct": -26.00838047257576,
       "brier_score": 0.24578232724808802,
       "first_origin_date": "2026-10-06",
       "next_target_date": "2026-12-09"
@@ -320,7 +320,7 @@
       "forecasts_scored": 55,
       "direction_hit_rate": 0.6363636363636364,
       "band_coverage": 0.8545454545454545,
-      "mean_realized_return_pct": -6.624967913437765,
+      "mean_realized_return_pct": -6.6249679134392725,
       "brier_score": 0.27985613899075046,
       "first_origin_date": "2026-10-06",
       "next_target_date": "2026-12-09"
@@ -333,7 +333,7 @@
       "forecasts_scored": 33,
       "direction_hit_rate": 0.0,
       "band_coverage": 0.3939393939393939,
-      "mean_realized_return_pct": -28.273235497272914,
+      "mean_realized_return_pct": -28.27323549727273,
       "brier_score": 0.35644929059077074,
       "first_origin_date": "2026-10-06",
       "next_target_date": "2026-12-09"
@@ -385,7 +385,7 @@
       "forecasts_scored": 55,
       "direction_hit_rate": 0.41818181818181815,
       "band_coverage": 0.8909090909090909,
-      "mean_realized_return_pct": -6.161981677267728,
+      "mean_realized_return_pct": -6.161981677269091,
       "brier_score": 0.25121360875355003,
       "first_origin_date": "2026-10-06",
       "next_target_date": "2026-12-09"
@@ -398,7 +398,7 @@
       "forecasts_scored": 33,
       "direction_hit_rate": 0.0,
       "band_coverage": 0.24242424242424243,
-      "mean_realized_return_pct": -26.904936364255065,
+      "mean_realized_return_pct": -26.904936364242424,
       "brier_score": 0.1987945407139854,
       "first_origin_date": "2026-10-06",
       "next_target_date": "2026-12-09"
@@ -450,7 +450,7 @@
       "forecasts_scored": 55,
       "direction_hit_rate": 0.6727272727272727,
       "band_coverage": 0.9818181818181818,
-      "mean_realized_return_pct": -6.882170344046998,
+      "mean_realized_return_pct": -6.882170344034546,
       "brier_score": null,
       "first_origin_date": "2026-10-06",
       "next_target_date": "2026-12-09"
@@ -463,7 +463,7 @@
       "forecasts_scored": 33,
       "direction_hit_rate": 0.2727272727272727,
       "band_coverage": 0.9696969696969697,
-      "mean_realized_return_pct": -25.769847255297176,
+      "mean_realized_return_pct": -25.769847255151515,
       "brier_score": null,
       "first_origin_date": "2026-10-06",
       "next_target_date": "2026-12-09"
@@ -684,7 +684,7 @@
       "forecasts_scored": 55,
       "direction_hit_rate": 0.6,
       "band_coverage": 0.7818181818181819,
-      "mean_realized_return_pct": -5.803029853432683,
+      "mean_realized_return_pct": -5.80302985335709,
       "brier_score": null,
       "first_origin_date": "2026-10-06",
       "next_target_date": "2026-12-09"
@@ -697,7 +697,7 @@
       "forecasts_scored": 33,
       "direction_hit_rate": 0.030303030303030304,
       "band_coverage": 0.24242424242424243,
-      "mean_realized_return_pct": -23.37724503062157,
+      "mean_realized_return_pct": -23.377245030757578,
       "brier_score": null,
       "first_origin_date": "2026-10-06",
       "next_target_date": "2026-12-09"
@@ -918,7 +918,7 @@
       "forecasts_scored": 55,
       "direction_hit_rate": 0.6181818181818182,
       "band_coverage": 0.9090909090909091,
-      "mean_realized_return_pct": -5.488455147597398,
+      "mean_realized_return_pct": -5.488455147627273,
       "brier_score": null,
       "first_origin_date": "2026-10-06",
       "next_target_date": "2026-12-09"
@@ -931,7 +931,7 @@
       "forecasts_scored": 33,
       "direction_hit_rate": 0.5454545454545454,
       "band_coverage": 0.3939393939393939,
-      "mean_realized_return_pct": -23.229814276939525,
+      "mean_realized_return_pct": -23.229814276969698,
       "brier_score": null,
       "first_origin_date": "2026-10-06",
       "next_target_date": "2026-12-09"
@@ -1152,7 +1152,7 @@
       "forecasts_scored": 55,
       "direction_hit_rate": 0.7090909090909091,
       "band_coverage": 0.8727272727272727,
-      "mean_realized_return_pct": -6.059966903200694,
+      "mean_realized_return_pct": -6.059966903263636,
       "brier_score": null,
       "first_origin_date": "2026-10-06",
       "next_target_date": "2026-12-09"
@@ -1165,7 +1165,7 @@
       "forecasts_scored": 33,
       "direction_hit_rate": 0.2727272727272727,
       "band_coverage": 0.15151515151515152,
-      "mean_realized_return_pct": -26.006351806010052,
+      "mean_realized_return_pct": -26.00635180590909,
       "brier_score": null,
       "first_origin_date": "2026-10-06",
       "next_target_date": "2026-12-09"
@@ -1386,7 +1386,7 @@
       "forecasts_scored": 55,
       "direction_hit_rate": 0.6545454545454545,
       "band_coverage": 0.8363636363636363,
-      "mean_realized_return_pct": -6.612033483801402,
+      "mean_realized_return_pct": -6.612033483802909,
       "brier_score": null,
       "first_origin_date": "2026-10-06",
       "next_target_date": "2026-12-09"
@@ -1399,7 +1399,7 @@
       "forecasts_scored": 33,
       "direction_hit_rate": 0.24242424242424243,
       "band_coverage": 0.3939393939393939,
-      "mean_realized_return_pct": -28.23656274203843,
+      "mean_realized_return_pct": -28.23656274212121,
       "brier_score": null,
       "first_origin_date": "2026-10-06",
       "next_target_date": "2026-12-09"
@@ -1620,7 +1620,7 @@
       "forecasts_scored": 55,
       "direction_hit_rate": 0.5636363636363636,
       "band_coverage": 0.8727272727272727,
-      "mean_realized_return_pct": -6.147468238131364,
+      "mean_realized_return_pct": -6.147468238132728,
       "brier_score": null,
       "first_origin_date": "2026-10-06",
       "next_target_date": "2026-12-09"
@@ -1633,7 +1633,7 @@
       "forecasts_scored": 33,
       "direction_hit_rate": 0.06060606060606061,
       "band_coverage": 0.24242424242424243,
-      "mean_realized_return_pct": -26.87898279236909,
+      "mean_realized_return_pct": -26.878982792121214,
       "brier_score": null,
       "first_origin_date": "2026-10-06",
       "next_target_date": "2026-12-09"
@@ -1854,7 +1854,7 @@
       "forecasts_scored": 55,
       "direction_hit_rate": 0.6363636363636364,
       "band_coverage": null,
-      "mean_realized_return_pct": -5.803029853432683,
+      "mean_realized_return_pct": -5.80302985335709,
       "brier_score": 0.23756314319173918,
       "first_origin_date": "2026-10-06",
       "next_target_date": "2026-12-09"
@@ -1867,7 +1867,7 @@
       "forecasts_scored": 55,
       "direction_hit_rate": 0.41818181818181815,
       "band_coverage": null,
-      "mean_realized_return_pct": -6.059966903200694,
+      "mean_realized_return_pct": -6.059966903263636,
       "brier_score": 0.2678786234726149,
       "first_origin_date": "2026-10-06",
       "next_target_date": "2026-12-09"
