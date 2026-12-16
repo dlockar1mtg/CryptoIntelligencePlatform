@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-16T05:20:21.076031+00:00",
+  "generated_at_utc": "2026-12-16T20:25:45.570250+00:00",
   "latest_price_date": "2026-12-16",
   "log_rows": 9520,
-  "rows_added": 140,
-  "rows_scored_this_run": 12,
+  "rows_added": 0,
+  "rows_scored_this_run": 0,
   "v4_7d": {
     "label": "Context only. The 7-day direction model passed one final holdout (60 forecasts, 50% right against a 37% baseline). That sample is small, the 30- and 365-day versions did not qualify, and no buy or sell rule has been shown to work with it.",
     "status": "CONTEXT_ONLY",
@@ -21,8 +21,8 @@
         "horizon_days": 7,
         "origin_date": "2026-12-16",
         "target_date": "2026-12-23",
-        "origin_price": 44997.0,
-        "probability_up": 0.522801557860226,
+        "origin_price": 43713.0,
+        "probability_up": 0.5845970265128204,
         "direction": "UP",
         "complete_training_rows": 2279,
         "complete_validation_rows": 120,
@@ -38,8 +38,8 @@
         "horizon_days": 7,
         "origin_date": "2026-12-16",
         "target_date": "2026-12-23",
-        "origin_price": 1408.08,
-        "probability_up": 0.4779623873863137,
+        "origin_price": 1351.88,
+        "probability_up": 0.49444236926991103,
         "direction": "DOWN_OR_FLAT",
         "complete_training_rows": 2279,
         "complete_validation_rows": 120,
@@ -73,7 +73,7 @@
       "forecasts_scored": 41,
       "direction_hit_rate": 0.21951219512195122,
       "band_coverage": 0.975609756097561,
-      "mean_realized_return_pct": -26.37645901075562,
+      "mean_realized_return_pct": -26.376459010731708,
       "brier_score": 0.2088521385652306,
       "first_origin_date": "2026-10-06",
       "next_target_date": "2026-12-17"
@@ -138,7 +138,7 @@
       "forecasts_scored": 41,
       "direction_hit_rate": 0.12195121951219512,
       "band_coverage": 0.1951219512195122,
-      "mean_realized_return_pct": -25.143330770260313,
+      "mean_realized_return_pct": -25.143330770365854,
       "brier_score": 0.23828657364601621,
       "first_origin_date": "2026-10-06",
       "next_target_date": "2026-12-17"
@@ -203,7 +203,7 @@
       "forecasts_scored": 41,
       "direction_hit_rate": 0.1951219512195122,
       "band_coverage": 0.36585365853658536,
-      "mean_realized_return_pct": -23.99884974778908,
+      "mean_realized_return_pct": -23.99884974780488,
       "brier_score": 0.1707649549997019,
       "first_origin_date": "2026-10-06",
       "next_target_date": "2026-12-17"
@@ -268,7 +268,7 @@
       "forecasts_scored": 41,
       "direction_hit_rate": 0.24390243902439024,
       "band_coverage": 0.2682926829268293,
-      "mean_realized_return_pct": -26.03171959851797,
+      "mean_realized_return_pct": -26.031719598414632,
       "brier_score": 0.22561948502688467,
       "first_origin_date": "2026-10-06",
       "next_target_date": "2026-12-17"
@@ -333,7 +333,7 @@
       "forecasts_scored": 41,
       "direction_hit_rate": 0.12195121951219512,
       "band_coverage": 0.5121951219512195,
-      "mean_realized_return_pct": -27.936215053435838,
+      "mean_realized_return_pct": -27.93621505341463,
       "brier_score": 0.34694068003976786,
       "first_origin_date": "2026-10-06",
       "next_target_date": "2026-12-17"
@@ -398,7 +398,7 @@
       "forecasts_scored": 41,
       "direction_hit_rate": 0.0,
       "band_coverage": 0.1951219512195122,
-      "mean_realized_return_pct": -26.259729325797913,
+      "mean_realized_return_pct": -26.25972932585366,
       "brier_score": 0.1928690370322548,
       "first_origin_date": "2026-10-06",
       "next_target_date": "2026-12-17"
@@ -463,7 +463,7 @@
       "forecasts_scored": 41,
       "direction_hit_rate": 0.4146341463414634,
       "band_coverage": 0.975609756097561,
-      "mean_realized_return_pct": -26.37369948392635,
+      "mean_realized_return_pct": -26.37369948390244,
       "brier_score": null,
       "first_origin_date": "2026-10-06",
       "next_target_date": "2026-12-17"
@@ -697,7 +697,7 @@
       "forecasts_scored": 41,
       "direction_hit_rate": 0.1951219512195122,
       "band_coverage": 0.1951219512195122,
-      "mean_realized_return_pct": -25.168159577577388,
+      "mean_realized_return_pct": -25.16815957768293,
       "brier_score": null,
       "first_origin_date": "2026-10-06",
       "next_target_date": "2026-12-17"
@@ -931,7 +931,7 @@
       "forecasts_scored": 41,
       "direction_hit_rate": 0.6341463414634146,
       "band_coverage": 0.3902439024390244,
-      "mean_realized_return_pct": -23.972196781935423,
+      "mean_realized_return_pct": -23.97219678195122,
       "brier_score": null,
       "first_origin_date": "2026-10-06",
       "next_target_date": "2026-12-17"
@@ -1165,7 +1165,7 @@
       "forecasts_scored": 41,
       "direction_hit_rate": 0.4146341463414634,
       "band_coverage": 0.2682926829268293,
-      "mean_realized_return_pct": -26.027426965347242,
+      "mean_realized_return_pct": -26.027426965243905,
       "brier_score": null,
       "first_origin_date": "2026-10-06",
       "next_target_date": "2026-12-17"
@@ -1399,7 +1399,7 @@
       "forecasts_scored": 41,
       "direction_hit_rate": 0.3170731707317073,
       "band_coverage": 0.5121951219512195,
-      "mean_realized_return_pct": -27.884823638069985,
+      "mean_realized_return_pct": -27.88482363804878,
       "brier_score": null,
       "first_origin_date": "2026-10-06",
       "next_target_date": "2026-12-17"
@@ -1633,7 +1633,7 @@
       "forecasts_scored": 41,
       "direction_hit_rate": 0.04878048780487805,
       "band_coverage": 0.1951219512195122,
-      "mean_realized_return_pct": -26.236581694334497,
+      "mean_realized_return_pct": -26.236581694390242,
       "brier_score": null,
       "first_origin_date": "2026-10-06",
       "next_target_date": "2026-12-17"
